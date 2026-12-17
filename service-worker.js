@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mah-yesh-litzfot-v2';
+const CACHE_NAME = 'mah-yesh-litzfot-v3';
 const SHELL_FILES = [
   './index.html',
   './manifest.json',
