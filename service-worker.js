@@ -1,10 +1,12 @@
-const CACHE_NAME = 'mah-yesh-litzfot-v3';
+const CACHE_NAME = 'mah-yesh-litzfot-v4';
 const SHELL_FILES = [
   './index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
+  './index.inline1.js',
+  './vendor/supabase.js',
 ];
 
 // Files that rarely change — safe to cache-first.
